@@ -1,4 +1,4 @@
-# Algorithm_Hanoi
+# assessment
 PukiWiki 1.5 以降向けに作成した自作プラグインを置いています。
 今の所1.5.3で動作確認済み。
 
